@@ -4,7 +4,7 @@
 
 - TypeScript (ESM, `"type": "module"`), published as `@vanityx/core`.
 - Go search engine compiled to WebAssembly with TinyGo (`-target=wasm -scheduler=none --no-debug`).
-- Ethereum primitives from `github.com/luxfi/geth/common` and `github.com/luxfi/crypto`; glob matching from `github.com/gobwas/glob`.
+- Ethereum primitives from `lux.network/geth/common` and `lux.network/crypto`; glob matching from `github.com/gobwas/glob`.
 - Build, format, lint, test, and pack run through Vite+ (`vp`); the package manager is pnpm.
 - Tests: Go tests with `go test ./...`, TypeScript tests with Vitest through `vp test`.
 
