@@ -12,8 +12,8 @@ import (
 	"strings"
 
 	"github.com/gobwas/glob"
-	"github.com/luxfi/crypto"
-	e "github.com/luxfi/geth/common"
+	"lux.network/crypto"
+	e "lux.network/geth/common"
 )
 
 // ErrInvalidPattern reports a pattern that cannot be turned into a matcher.

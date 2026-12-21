@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	e "github.com/luxfi/geth/common"
+	e "lux.network/geth/common"
 )
 
 var (

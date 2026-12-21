@@ -9,7 +9,7 @@ import (
 	"testing"
 
 	vs "github.com/liumingxun/vanityx/pkg/search"
-	e "github.com/luxfi/geth/common"
+	e "lux.network/geth/common"
 )
 
 var (
