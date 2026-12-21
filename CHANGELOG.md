@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.1 (2026-12-21)
+
+## What's Changed
+* fix(deps): update lux pkgs by @Liumingxun in https://github.com/Liumingxun/vanityx/pull/24
+
+
+**Full Changelog**: https://github.com/Liumingxun/vanityx/compare/v2.0.0...v2.0.1
+
 ## 2.0.0 (2026-11-24)
 
 ## What's Changed
