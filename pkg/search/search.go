@@ -12,7 +12,6 @@ import (
 	"strings"
 
 	"github.com/gobwas/glob"
-	"lux.network/crypto"
 	e "lux.network/geth/common"
 )
 
@@ -46,13 +45,13 @@ func (p *Pair) Address() string { return p.address }
 // addressHasher derives CREATE2 addresses without allocating on every nonce.
 // Its buffer mirrors keccak256(0xff ++ deployer ++ salt ++ initcodeHash).
 type addressHasher struct {
-	state crypto.KeccakState
+	state e.KeccakState
 	buf   [85]byte
 	out   [32]byte
 }
 
 func newAddressHasher(deployer e.Address, initcodeHash []byte, saltPrefix []byte) *addressHasher {
-	h := &addressHasher{state: crypto.NewKeccakState()}
+	h := &addressHasher{state: e.NewKeccakState()}
 	h.buf[0] = 0xff
 	copy(h.buf[1:21], deployer[:])
 	copy(h.buf[21:53], saltPrefix)
